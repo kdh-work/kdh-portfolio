@@ -11,9 +11,6 @@ export const profile: Profile = {
     { label: "React · Next.js", note: "개인 프로젝트" },
     { label: "B2B 엔터프라이즈 콘솔", note: "담당 도메인" },
   ],
-  email: "kdhtoon@gmail.com",
-  location: "경기도 수원시",
-  education: "동국대학교 컴퓨터공학전공 학사",
   updatedAt: "2026.12",
 };
 

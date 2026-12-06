@@ -7,12 +7,7 @@ export type Profile = {
   lede: string;
   /** 히어로 하단 요약 지표 */
   facts: { label: string; note: string }[];
-  email: string;
-  /** 이력서·경력기술서 PDF 경로. 비워두면 "준비 중"으로 표시한다. */
-  docsHref?: string;
-  /** 공개 페이지에는 전화번호를 두지 않는다. 파일로 제출하는 이력서에만 기재. */
-  location: string;
-  education: string;
+  /** 공개 페이지에는 연락처(이메일, 전화번호, 거주지)와 학교를 두지 않는다. 파일로 제출하는 이력서에만 기재. */
   updatedAt: string;
 };
 

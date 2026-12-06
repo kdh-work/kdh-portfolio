@@ -8,7 +8,6 @@ const NAV = [
   { href: "#work", label: "실무 프로젝트" },
   { href: "#personal", label: "개인 프로젝트" },
   { href: "#stack", label: "사용 기술" },
-  { href: "#contact", label: "연락" },
 ];
 
 export function SiteHeader() {
