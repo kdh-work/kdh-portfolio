@@ -134,7 +134,7 @@ export const personalProjects: Project[] = [
 
 export const techGroups: TechGroup[] = [
   {
-    title: "실무 · 4년 9개월",
+    title: "실무 · 4년 11개월",
     entries: [
       { term: "언어", description: "TypeScript, JavaScript" },
       { term: "프레임워크", description: "Vue 3 Composition API, Vue 2" },

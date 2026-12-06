@@ -6,7 +6,7 @@ export const profile: Profile = {
   headline: "설정이 많은 화면을 조합으로 정리합니다",
   lede: "통합 모니터링과 클라우드 관리 플랫폼에서 장치·플랫폼 설정 영역을 담당했습니다. 조건이 얽혀 사용자가 판단하기 어려운 화면을, 앞단의 선택 하나가 이후 구성을 결정하는 구조로 바꿔왔습니다.",
   facts: [
-    { label: "4년 9개월", note: "2021.12 ~ 재직 중" },
+    { label: "4년 11개월", note: "2021.12 ~ 재직 중" },
     { label: "Vue 3 · TypeScript", note: "실무 주력" },
     { label: "React · Next.js", note: "개인 프로젝트" },
     { label: "B2B 엔터프라이즈 콘솔", note: "담당 도메인" },
@@ -14,7 +14,7 @@ export const profile: Profile = {
   email: "kdhtoon@gmail.com",
   location: "경기도 수원시",
   education: "동국대학교 컴퓨터공학전공 학사",
-  updatedAt: "2026.10",
+  updatedAt: "2026.12",
 };
 
 export const companies: Company[] = [
@@ -22,7 +22,7 @@ export const companies: Company[] = [
     name: "오케스트로㈜",
     period: "2022.07 ~ 재직 중",
     department: "CMP실 인벤토리2팀",
-    title: "주임",
+    title: "팀원",
     projects: [
       {
         name: "OKESTRO CMP 클라우드 통합 관리 솔루션",
